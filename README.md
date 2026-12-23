@@ -1,8 +1,10 @@
+🌐 **Español** · [English](./README.en.md)
+
 # Caza Genios — Sitio Web Oficial
 
 Landing y catálogo web del **Club & Academia de Ajedrez Caza Genios** (La Paz, Bolivia).
 
-🌐 **Sitio web en producción:** [https://cazagenios.com](https://cazagenios.com)
+🔗 **Sitio web en producción:** [https://cazagenios.com](https://cazagenios.com)
 
 > **Nota:** El código fuente y los recursos internos del proyecto se mantienen en un repositorio privado. Este repositorio público documenta la arquitectura y las tecnologías empleadas en el desarrollo del sitio.
 
